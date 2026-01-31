@@ -1,0 +1,21 @@
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+
+# Build artifacts
+*.o
+*.a
+*.elf
+*.map
+*.bin
+!release/*.bin
+
+# Secrets
+.env
+secrets.h
+
+# OS
+.DS_Store
+Thumbs.db
